@@ -4,7 +4,7 @@
     * provides different methods to _collate_ batch data through pytorch [DataLoader](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#iterating-through-the-dataset).
 * `parsers.py`
     * provides functions to convert data from input file to an appropriate format/shape for algorithms.
-* `loader_factory.py`
+* `factories.py`
     * provides APIs for constructing [DataLoader](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#iterating-through-the-dataset). 
 * `datasets.py`
     * provides pytorch [Dataset](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#dataset-class) APIs for supported data structures.
