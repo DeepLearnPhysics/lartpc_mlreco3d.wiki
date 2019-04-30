@@ -5,7 +5,9 @@
 * `parsers.py`
     * provides functions to convert data from input file to an appropriate format/shape for algorithms.
 * `factories.py`
-    * provides APIs for constructing [DataLoader](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#iterating-through-the-dataset). 
+    * provides APIs for constructing pytorch [Dataset and DataLoader](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#iterating-through-the-dataset). 
+* `samplers.py`
+    * custom entry number sampler classes for DataLoader.
 * `datasets.py`
     * provides pytorch [Dataset](https://pytorch.org/tutorials/beginner/data_loading_tutorial.html#dataset-class) APIs for supported data structures.
 
